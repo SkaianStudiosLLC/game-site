@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platformer - Game Hub</title>
+  <link rel="stylesheet" href="platform.css">
+</head>
+<body>
+  <!-- Shared Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="main-menu.html">🎮 Game Hub</a>
+    </div>
+    <div class="profile">
+      <span id="profileName">Player</span>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
+  </header>
+
+  <!-- Game Content -->
+  <main class="game-content platform-game">
+    <div class="game-header">
+      <h1>Platform Adventure</h1>
+      <div class="game-controls">
+        <div>← → Move | SPACE Jump</div>
+      </div>
+    </div>
+
+    <div class="game-canvas-container">
+      <canvas id="game" width="800" height="500"></canvas>
+    </div>
+
+    <div class="game-footer">
+      <button onclick="location.reload()" class="game-btn">Restart</button>
+    </div>
+  </main>
+
+  <script src="main-menu.js"></script>
+  <script src="platform.js"></script>
+</body>
+</html>

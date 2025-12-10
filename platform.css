@@ -1,0 +1,125 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar reuse from main theme */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(20px);
+  padding: 10px 40px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 2px solid #8e54e9;
+  color: #fff;
+}
+
+.navbar .logo a,
+.navbar .profile span {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.navbar .logo a:hover {
+  text-decoration: underline;
+}
+
+.logout-btn {
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+.logout-btn:hover {
+  background: #ff4757;
+  border-color: #ff4757;
+}
+
+/* Main game container */
+.game-content {
+  max-width: 900px;
+  margin: auto;
+  min-height: 100vh;
+  padding: 80px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+/* Game header */
+.game-header {
+  margin-bottom: 40px;
+}
+.game-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.game-controls {
+  background: rgba(255,255,255,0.15);
+  padding: 12px 24px;
+  border-radius: 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  max-width: 300px;
+  margin: 10px auto 0 auto;
+}
+
+/* Canvas container */
+.game-canvas-container {
+  background: rgba(26,26,46,0.9);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 0 25px #8e54e9;
+}
+
+/* Canvas */
+#game {
+  display: block;
+  margin: 0 auto;
+  background: #1a1a2e;
+  border-radius: 12px;
+  border: 2px solid rgba(255,255,255,0.3);
+  box-shadow: 0 0 15px #8e54e9;
+}
+
+/* Buttons */
+.game-footer .game-btn {
+  background: #8e54e9;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 16px;
+  box-shadow: 0 5px 15px #6b43c1;
+}
+.game-footer .game-btn:hover {
+  background: #6b43c1;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #4b3390;
+}

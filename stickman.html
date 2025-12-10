@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stickman Tower Defense - Game Hub</title>
+  <link rel="stylesheet" href="stickman.css" />
+</head>
+<body>
+  <!-- Shared Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="main-menu.html">🎮 Game Hub</a>
+    </div>
+    <div class="profile">
+      <span id="profileName">Player</span>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
+  </header>
+
+  <!-- Game Content: Sidebar + Main -->
+  <main class="game-content">
+    <aside class="tower-sidebar">
+      <h2>Towers</h2>
+ <div class="tower-selector">
+  <div class="tower-option selected" data-type="basic">
+    <div class="tower-icon" style="background:#5555cc;"></div>
+    <div>Basic<br /><small>50g</small></div>
+  </div>
+  <div class="tower-option" data-type="fast">
+    <div class="tower-icon" style="background:#55cc55;"></div>
+    <div>Fast<br /><small>70g</small></div>
+  </div>
+  <div class="tower-option" data-type="strong">
+    <div class="tower-icon" style="background:#cc5555;"></div>
+    <div>Strong<br /><small>100g</small></div>
+  </div>
+  <div class="tower-option" data-type="EvoStrong">
+    <div class="tower-icon" style="background:#cc5500;"></div>
+    <div>EvoStrong<br /><small>120g</small></div>
+  </div>
+</div>
+
+      <div class="tower-stats-panel">
+        <h3>Tower Info</h3>
+        <div id="towerStats">
+          Cost: 50g | Range: 100 | Damage: 5 | Rate: 60
+        </div>
+      </div>
+    </aside>
+
+    <section class="game-main">
+      <div class="game-header">
+        <h1>Stickman Tower Defense</h1>
+        <div class="game-stats">
+          <div>Lives: <span id="lives">5</span></div>
+          <div>Gold: <span id="gold">100</span></div>
+          <div>Wave: <span id="wave">0</span></div>
+        </div>
+      </div>
+
+      <div class="game-canvas-container">
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+        <button id="startWave" class="game-btn">Start Wave</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="main-menu.js"></script>
+  <script src="stickman.js"></script>
+</body>
+</html>

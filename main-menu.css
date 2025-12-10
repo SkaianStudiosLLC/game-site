@@ -1,0 +1,208 @@
+/* ========================================
+   MAIN-MENU.CSS - Game Hub Complete Styles
+   ======================================== */
+
+/* Reset & Base */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+  color: #fff; 
+  min-height: 100vh; 
+}
+
+/* Launcher Page (index.html) */
+.launch-btn { 
+  font-size: 1.4rem; padding: 18px 40px; 
+  background: linear-gradient(45deg, #8e54e9, #6b43c1); 
+  border: none; border-radius: 12px; color: #fff; 
+  font-weight: 700; cursor: pointer; 
+  box-shadow: 0 10px 30px rgba(142,84,233,0.4); 
+  transition: all 0.3s ease; letter-spacing: 1px; 
+}
+.launch-btn:hover { 
+  transform: translateY(-3px) scale(1.05); 
+  box-shadow: 0 15px 40px rgba(142,84,233,0.6); 
+}
+
+/* Authentication */
+.auth-container { 
+  display: flex; align-items: center; justify-content: center; 
+  min-height: 100vh; padding: 20px; 
+}
+.auth-card { 
+  background: rgba(255,255,255,0.12); 
+  backdrop-filter: blur(10px); border-radius: 24px; 
+  padding: 48px 40px; width: 100%; max-width: 380px; 
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1); text-align: center; 
+}
+.title { 
+  font-size: 2.5rem; font-weight: 700; margin-bottom: 32px; 
+  letter-spacing: -0.5px; 
+}
+.auth-section h2 { font-size: 1.6rem; margin-bottom: 24px; }
+.auth-section input { 
+  width: 100%; padding: 16px; margin-bottom: 16px; 
+  background: rgba(255,255,255,0.2); border: none; border-radius: 12px; 
+  color: #fff; font-size: 16px; 
+}
+.auth-section input::placeholder { color: rgba(255,255,255,0.7); }
+.auth-section input:focus { 
+  outline: none; background: rgba(255,255,255,0.3); 
+  box-shadow: 0 0 0 3px rgba(255,255,255,0.2); 
+}
+.auth-section button { 
+  width: 100%; padding: 16px; background: #8e54e9; 
+  border: none; border-radius: 12px; color: #fff; 
+  font-size: 16px; font-weight: 600; cursor: pointer; 
+  transition: all 0.3s; 
+}
+.auth-section button:hover { 
+  background: #6b43c1; transform: translateY(-2px); 
+}
+.toggle-link { margin-top: 20px; font-size: 15px; }
+.toggle-link a { color: #ffd6ff; text-decoration: none; font-weight: 500; }
+
+/* Navbar (Shared) */
+.navbar { 
+  position: fixed; top: 0; left: 0; right: 0; 
+  background: rgba(255,255,255,0.15); backdrop-filter: blur(20px); 
+  padding: 20px 40px; display: flex; justify-content: space-between; 
+  align-items: center; z-index: 100; 
+}
+.logo { font-size: 1.6rem; font-weight: 700; }
+.logo a { color: #fff; text-decoration: none; }
+.profile { display: flex; align-items: center; gap: 16px; }
+.logout-btn { 
+  background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); 
+  padding: 8px 16px; border-radius: 20px; color: #fff; 
+  font-size: 14px; cursor: pointer; transition: all 0.3s; 
+}
+.logout-btn:hover { background: #ff4757; border-color: #ff4757; }
+
+/* Main Dashboard */
+.dashboard { min-height: 100vh; }
+.main-content { 
+  padding: 140px 40px 40px; max-width: 1200px; margin: 0 auto; 
+}
+.welcome { text-align: center; margin-bottom: 60px; }
+.welcome h1 { font-size: 3rem; font-weight: 700; margin-bottom: 12px; }
+.welcome p { font-size: 1.3rem; opacity: 0.9; }
+
+/* Games Grid */
+.games-grid { 
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+  gap: 24px; margin-bottom: 60px; 
+}
+.game-card { 
+  background: rgba(255,255,255,0.12); border-radius: 20px; 
+  padding: 32px 24px; text-decoration: none; color: #fff; 
+  transition: all 0.3s; border: 1px solid rgba(255,255,255,0.1); 
+}
+.game-card:hover { 
+  transform: translateY(-8px); background: rgba(255,255,255,0.2); 
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2); 
+}
+.game-icon { font-size: 3rem; margin-bottom: 16px; }
+.game-card h3 { font-size: 1.4rem; font-weight: 600; margin-bottom: 4px; }
+.game-card p { opacity: 0.8; font-size: 0.95rem; }
+
+/* Leaderboard */
+.leaderboard-section { margin: 60px auto 40px; max-width: 800px; }
+.leaderboard-section h2 { text-align: center; font-size: 2.2rem; margin-bottom: 30px; }
+.leaderboard-tabs { display: flex; gap: 10px; justify-content: center; margin-bottom: 30px; }
+.tab-btn { 
+  background: rgba(255,255,255,0.15); color: #fff; border: none; 
+  padding: 12px 24px; border-radius: 25px; cursor: pointer; 
+  font-weight: 500; transition: all 0.3s; 
+}
+.tab-btn.active, .tab-btn:hover { background: #8e54e9; transform: translateY(-2px); }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+.leaderboard-table { 
+  width: 100%; background: rgba(255,255,255,0.12); 
+  border-radius: 16px; overflow: hidden; border-collapse: collapse; 
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2); 
+}
+.leaderboard-table th { 
+  background: rgba(142,84,233,0.4); padding: 20px 16px; 
+  text-align: left; font-weight: 600; font-size: 1rem; 
+}
+.leaderboard-table td { padding: 16px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.leaderboard-table tr:hover { background: rgba(255,255,255,0.08); }
+
+.rank-1 { background: linear-gradient(90deg, #ffd700, #ffed4e); color: #000; }
+.rank-2 { background: linear-gradient(90deg, #c0c0c0, #e5e5e5); color: #000; }
+.rank-3 { background: linear-gradient(90deg, #cd7f32, #d4a76a); color: #fff; }
+.your-score { background: rgba(142,84,233,0.3) !important; border-left: 4px solid #8e54e9; }
+
+/* News Panel */
+.news-panel { 
+  background: rgba(255,255,255,0.12); border-radius: 16px; 
+  padding: 32px; text-align: center; 
+}
+.news-panel h3 { font-size: 1.3rem; margin-bottom: 20px; }
+.news-item { padding: 12px 0; opacity: 0.9; font-size: 15px; }
+
+/* Game Pages */
+.game-content { padding: 140px 40px 40px; max-width: 1200px; margin: 0 auto; min-height: 100vh; }
+.game-header { 
+  text-align: center; margin-bottom: 40px; 
+  display: flex; justify-content: space-between; align-items: center; 
+  flex-wrap: wrap; gap: 20px; 
+}
+.game-header h1 { font-size: 2.5rem; font-weight: 700; margin: 0; }
+.game-stats { display: flex; gap: 30px; font-size: 1.2rem; font-weight: 500; }
+.game-stats div { background: rgba(255,255,255,0.15); padding: 12px 20px; border-radius: 20px; }
+.game-controls { background: rgba(255,255,255,0.15); padding: 12px 24px; border-radius: 20px; font-size: 1.1rem; }
+
+.game-canvas-container { 
+  background: rgba(0,0,0,0.3); border-radius: 20px; padding: 20px; 
+  margin-bottom: 40px; text-align: center; 
+}
+#gameCanvas, #game { 
+  border-radius: 12px; border: 2px solid rgba(255,255,255,0.2); 
+  display: block; margin: 0 auto; background: #222; 
+}
+.game-btn { 
+  background: #8e54e9; color: #fff; border: none; padding: 12px 24px; 
+  border-radius: 12px; font-weight: 600; cursor: pointer; 
+  transition: all 0.3s; font-size: 16px; 
+}
+.game-btn:hover { background: #6b43c1; transform: translateY(-2px); }
+
+.tower-selector { display: flex; gap: 20px; justify-content: center; margin-bottom: 30px; }
+.tower-option { 
+  background: rgba(255,255,255,0.12); padding: 20px; border-radius: 16px; 
+  cursor: pointer; transition: all 0.3s; text-align: center; min-width: 100px; 
+  border: 2px solid transparent; 
+}
+.tower-option:hover { background: rgba(255,255,255,0.2); transform: translateY(-4px); }
+.tower-option.selected { border-color: #8e54e9; background: rgba(142,84,233,0.3); }
+.tower-icon { width: 50px; height: 50px; border-radius: 50%; margin: 0 auto 10px; }
+.tower-selector div div { font-size: 0.9rem; font-weight: 500; }
+.tower-selector small { font-size: 0.8rem; opacity: 0.8; }
+
+.tower-stats-panel { 
+  background: rgba(255,255,255,0.12); border-radius: 16px; 
+  padding: 24px; text-align: center; max-width: 300px; margin: 0 auto; 
+}
+.tower-stats-panel h3 { margin-bottom: 16px; font-size: 1.2rem; }
+
+.game-footer { text-align: center; margin-top: 20px; }
+.platform-game .game-canvas-container { background: rgba(20,20,20,0.8); }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar { padding: 16px 24px; }
+  .main-content, .game-content { padding: 120px 20px 20px; }
+  .welcome h1 { font-size: 2.2rem; }
+  .games-grid { grid-template-columns: 1fr; }
+  .game-header { flex-direction: column; text-align: center; gap: 20px; }
+  .game-stats { justify-content: center; }
+  .tower-selector { flex-direction: column; align-items: center; }
+  .leaderboard-tabs { flex-direction: column; align-items: center; }
+  .leaderboard-table { font-size: 0.9rem; }
+  .leaderboard-table th, .leaderboard-table td { padding: 12px 8px; }
+}

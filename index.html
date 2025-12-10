@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Hub Launcher</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        height: 100vh;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+      }
+      h1 {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        text-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      }
+      .launch-btn {
+        font-size: 1.4rem;
+        padding: 18px 40px;
+        background: linear-gradient(45deg, #8e54e9, #6b43c1);
+        border: none;
+        border-radius: 12px;
+        color: #fff;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 10px 30px rgba(142, 84, 233, 0.4);
+        transition: all 0.3s ease;
+        letter-spacing: 1px;
+      }
+      .launch-btn:hover {
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 15px 40px rgba(142, 84, 233, 0.6);
+      }
+      .launch-btn:active {
+        transform: translateY(-1px);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🎮 Game Hub</h1>
+    <button class="launch-btn" id="launchBtn">
+      Launch Game Hub
+    </button>
+
+    <script>
+      document.getElementById("launchBtn").addEventListener("click", function() {
+        // Opens in NEW TAB exactly like browser + button
+        window.open("main-menu.html", "_blank");
+      });
+    </script>
+  </body>
+</html>
